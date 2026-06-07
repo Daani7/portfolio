@@ -28,10 +28,10 @@
 }
 
 .tab-btn.is-active {
-  background: linear-gradient(135deg, var(--accent-purple), var(--accent-blue));
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
   border-color: transparent;
   color: #fff;
-  box-shadow: 0 8px 24px rgba(124, 58, 237, 0.3);
+  box-shadow: 0 8px 24px rgba(var(--accent-primary-rgb), 0.3);
 }
 
 /* --- PROFESSIONAL GRID --- */
@@ -78,12 +78,12 @@
 
 .pro-card.is-active {
   border-color: rgba(255, 255, 255, 0.25);
-  background: linear-gradient(135deg, rgba(124, 58, 237, 0.08) 0%, rgba(59, 130, 246, 0.06) 100%);
-  box-shadow: 0 8px 32px rgba(124, 58, 237, 0.12);
+  background: linear-gradient(135deg, rgba(var(--accent-primary-rgb), 0.08) 0%, rgba(var(--accent-secondary-rgb), 0.06) 100%);
+  box-shadow: 0 8px 32px rgba(var(--accent-primary-rgb), 0.12);
 }
 
 .pro-card.is-active::before {
-  background: linear-gradient(90deg, var(--accent-purple), var(--accent-blue));
+  background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
 }
 
 .pro-card h4 {
@@ -175,9 +175,9 @@
 }
 
 .hr-filter-btn.is-active {
-  border-color: var(--accent-blue);
-  background: rgba(59, 130, 246, 0.1);
-  color: #60a5fa;
+  border-color: var(--accent-secondary);
+  background: rgba(var(--accent-secondary-rgb), 0.1);
+  color: var(--accent-secondary);
 }
 
 .hr-charts-grid {

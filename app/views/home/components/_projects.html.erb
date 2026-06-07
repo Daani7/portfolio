@@ -1,6 +1,6 @@
 <section id="projets" class="section" data-controller="professional-projects">
   <div class="container">
-    <div class="section-header" style="text-align: center;">
+    <div class="section-header scroll-reveal" style="text-align: center;">
       <h2>Mes <span class="gradient-text">Projets & Réalisations</span></h2>
       <p style="margin-left: auto; margin-right: auto; max-width: 600px;">
         Découvrez mon travail à travers mes projets personnels phares et mes réalisations professionnelles développées en entreprise.
@@ -8,7 +8,7 @@
     </div>
 
     <!-- TABS SELECTOR -->
-    <div class="projects-tabs">
+    <div class="projects-tabs scroll-reveal scroll-delay-1">
       <button class="tab-btn is-active" data-action="click->professional-projects#switchTab" data-tab-name="personal" data-professional-projects-target="tabBtn">
         <i class="fas fa-rocket" style="margin-right: 6px;"></i> Projets Phares
       </button>
@@ -21,7 +21,7 @@
     <div class="tab-content-pane" data-professional-projects-target="tabContent" data-tab-name="personal">
       <div class="projects-grid">
         <!-- Unified Ecosystem description card -->
-        <div class="glass project-card project-card--hero" style="position: relative; overflow: hidden;">
+        <div class="glass project-card project-card--hero scroll-reveal scroll-delay-2" style="position: relative; overflow: hidden;">
           <div class="icon-block icon-block--purple">
             <i class="fas fa-layer-group"></i>
           </div>
@@ -44,7 +44,7 @@
         <!-- Sub projects -->
         <div class="project-sub-grid">
           <!-- Insight Nexus -->
-          <div class="glass project-card">
+          <div class="glass project-card scroll-reveal scroll-delay-3">
             <div class="icon-block icon-block--blue">
               <i class="fas fa-book-open"></i>
             </div>
@@ -63,7 +63,7 @@
           </div>
 
           <!-- Insight Spirits -->
-          <div class="glass project-card">
+          <div class="glass project-card scroll-reveal scroll-delay-4">
             <div class="icon-block icon-block--green">
               <i class="fas fa-comments"></i>
             </div>
@@ -89,7 +89,7 @@
     <div class="tab-content-pane d-none" data-professional-projects-target="tabContent" data-tab-name="professional">
       <div class="pro-grid">
         <!-- Card 1: Maglev -->
-        <div class="glass pro-card is-active" data-action="click->professional-projects#selectProject" data-project-id="maglev" data-professional-projects-target="proCard">
+        <div class="glass pro-card is-active scroll-reveal" data-action="click->professional-projects#selectProject" data-project-id="maglev" data-professional-projects-target="proCard">
           <div class="icon-block icon-block--blue" style="width:40px; height:40px; font-size:1.1rem; margin-bottom:1rem;">
             <i class="fas fa-cubes"></i>
           </div>
@@ -101,7 +101,7 @@
         </div>
 
         <!-- Card 2: Health survey -->
-        <div class="glass pro-card" data-action="click->professional-projects#selectProject" data-project-id="health" data-professional-projects-target="proCard">
+        <div class="glass pro-card scroll-reveal scroll-delay-1" data-action="click->professional-projects#selectProject" data-project-id="health" data-professional-projects-target="proCard">
           <div class="icon-block icon-block--purple" style="width:40px; height:40px; font-size:1.1rem; margin-bottom:1rem;">
             <i class="fas fa-file-medical-alt"></i>
           </div>
@@ -113,7 +113,7 @@
         </div>
 
         <!-- Card 3: HR tracker -->
-        <div class="glass pro-card" data-action="click->professional-projects#selectProject" data-project-id="hr" data-professional-projects-target="proCard">
+        <div class="glass pro-card scroll-reveal scroll-delay-2" data-action="click->professional-projects#selectProject" data-project-id="hr" data-professional-projects-target="proCard">
           <div class="icon-block icon-block--green" style="width:40px; height:40px; font-size:1.1rem; margin-bottom:1rem;">
             <i class="fas fa-users-cog"></i>
           </div>
@@ -125,7 +125,7 @@
         </div>
 
         <!-- Card 4: Design System -->
-        <div class="glass pro-card" data-action="click->professional-projects#selectProject" data-project-id="components" data-professional-projects-target="proCard">
+        <div class="glass pro-card scroll-reveal scroll-delay-3" data-action="click->professional-projects#selectProject" data-project-id="components" data-professional-projects-target="proCard">
           <div class="icon-block icon-block--purple" style="width:40px; height:40px; font-size:1.1rem; margin-bottom:1rem;">
             <i class="fas fa-paint-brush"></i>
           </div>
@@ -138,7 +138,7 @@
       </div>
 
       <!-- PLAYGROUND VIEWPORTS -->
-      <div class="glass playground-container">
+      <div class="glass playground-container scroll-reveal scroll-delay-1">
         
         <!-- PLAYGROUND 1: MAGLEV PAGE BUILDER -->
         <div class="playground-pane" data-professional-projects-target="playgroundPane" data-project-id="maglev">

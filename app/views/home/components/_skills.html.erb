@@ -1,4 +1,4 @@
-<div class="section-header" style="text-align: center;">
+<div class="section-header scroll-reveal" style="text-align: center;">
   <h2>Mon <span class="gradient-text">Stack Technique</span></h2>
   <p style="margin-left: auto; margin-right: auto;">Des outils modernes pour des solutions robustes et évolutives.</p>
 </div>
@@ -15,8 +15,8 @@
 %>
 
 <div class="skills-grid">
-  <% skill_categories.each do |cat| %>
-    <div class="glass skill-card">
+  <% skill_categories.each_with_index do |cat, idx| %>
+    <div class="glass skill-card scroll-reveal scroll-delay-<%= idx + 1 %>">
       <div class="icon-block icon-block--<%= cat[:variant] %>">
         <i class="<%= cat[:icon] %>"></i>
       </div>

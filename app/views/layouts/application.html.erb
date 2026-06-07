@@ -11,14 +11,45 @@
     <%= csp_meta_tag %>
     <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
     <%= javascript_importmap_tags %>
+    
+    <script>
+      (function() {
+        const theme = localStorage.getItem('portfolio-theme') || 'purple';
+        const themes = {
+          purple: {
+            p: '#7c3aed', prgb: '124, 58, 237',
+            s: '#3b82f6', srgb: '59, 130, 246'
+          },
+          cyan: {
+            p: '#06b6d4', prgb: '6, 182, 212',
+            s: '#ec4899', srgb: '236, 72, 153'
+          },
+          emerald: {
+            p: '#10b981', prgb: '16, 185, 129',
+            s: '#06b6d4', srgb: '6, 182, 212'
+          },
+          solar: {
+            p: '#f97316', prgb: '249, 115, 22',
+            s: '#f43f5e', srgb: '244, 63, 94'
+          }
+        };
+        const active = themes[theme] || themes.purple;
+        const root = document.documentElement;
+        root.style.setProperty('--accent-primary', active.p);
+        root.style.setProperty('--accent-primary-rgb', active.prgb);
+        root.style.setProperty('--accent-secondary', active.s);
+        root.style.setProperty('--accent-secondary-rgb', active.srgb);
+      })();
+    </script>
   </head>
 
-  <body>
+  <body data-controller="scroll-reveal">
     <div class="bg-ambiance"></div>
     <div class="bg-grid"></div>
 
     <%= render 'layouts/navbar' %>
     <%= yield %>
+    <%= render 'layouts/theme_customizer' %>
     <%= render 'layouts/footer' %>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
