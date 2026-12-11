@@ -1,8 +1,9 @@
 Rails.application.routes.draw do
-  get '/home', to: 'home#index'
-  get '/contact', to: 'contact#index'
+  root "home#index"
 
-  resources :projects
+  post "/contact", to: "contact#create"
 
-  root 'home#index'
+  get "/home", to: redirect("/")
+  get "/projects", to: redirect("/#ecosysteme")
+  get "/contact", to: redirect("/#contact")
 end

@@ -1,0 +1,388 @@
+<section id="ecosysteme" class="section-block">
+  <div class="shell">
+    <header class="section-head" data-reveal>
+      <span class="section-index">01 / Écosystème Produit</span>
+      <h2 class="section-title">Quatre produits en production. Un seul noyau.</h2>
+      <p class="section-desc">
+        Conçu, développé et hébergé de bout en bout : une plateforme éditoriale et son serveur MCP, un studio vidéo 2D/3D piloté par IA, une application communautaire vocale native (desktop & iOS) et un launcher de jeux.
+      </p>
+    </header>
+
+    <div class="bento-stack">
+      <!-- PRODUCT 1: INSIGHT STUDIO -->
+      <article class="product-card product-card--wide" data-reveal>
+        <div class="product-content">
+          <div>
+            <div class="product-top-row">
+              <div class="product-identity">
+                <div class="product-logo product-logo--studio">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+                    <path d="m10 9 5 3-5 3V9Z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="product-eyebrow">Studio Vidéo 2D/3D · IA Native</div>
+                  <h3 class="product-name">Insight Studio</h3>
+                </div>
+              </div>
+              <a href="https://studio.insight-nexus.fr/" target="_blank" rel="noopener noreferrer" class="live-url-pill">
+                <span>studio.insight-nexus.fr</span>
+                <span>↗</span>
+              </a>
+            </div>
+
+            <p class="product-summary">
+              Studio web de montage vidéo et de création visuelle conçu pour être <strong>piloté directement par des IA</strong> (Claude, ChatGPT, Cursor via le protocole <strong>MCP</strong>) tout en restant intégralement éditable à la main.
+            </p>
+
+            <ul class="feature-bullets">
+              <li>
+                <span class="bullet-check">→</span>
+                <span><strong>Scène 2D & 3D unifiée</strong> : vidéos, modèles <code>.glb</code>, typographie cinétique, particules et caméra partagée sur une même timeline.</span>
+              </li>
+              <li>
+                <span class="bullet-check">→</span>
+                <span><strong>Montage musical & outils avancés</strong> : détection automatique des beats/drops, étalonnage GPU, chroma key, rotoscopie, motion tracking et sous-titres animés mot-à-mot.</span>
+              </li>
+              <li>
+                <span class="bullet-check">→</span>
+                <span><strong>Contrôle temps réel via MCP</strong> : chaque action de l'IA s'affiche en direct dans l'éditeur, reste annulable et s'exporte en MP4 ou WebM.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="product-footer">
+            <div class="chip-row">
+              <span class="chip chip--platform">WebGL / Three.js</span>
+              <span class="chip">React & TypeScript</span>
+              <span class="chip">MCP (Streamable HTTP)</span>
+              <span class="chip">GPU Shaders</span>
+              <span class="chip">MP4 / WebM</span>
+            </div>
+            <a href="https://studio.insight-nexus.fr/" target="_blank" rel="noopener noreferrer" class="product-cta-link">
+              Ouvrir Insight Studio <span>↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Custom NLE 2D/3D + MCP Timeline Preview -->
+        <div class="product-preview" aria-hidden="true">
+          <div class="ui-window">
+            <div class="ui-window-bar">
+              <div class="ui-window-dots"><i></i><i></i><i></i></div>
+              <span>Insight Studio · Timeline 2D/3D</span>
+              <span>00:14:08 · 60fps</span>
+            </div>
+            <div class="studio-mockup-body">
+              <div class="studio-viewport">
+                <div class="studio-viewport-top">
+                  <span>Caméra Active · FOV 45°</span>
+                  <span class="studio-3d-badge">Scène 3D .glb + GPU Grade</span>
+                </div>
+                <div class="studio-kinetic-caption">
+                  Montage calé sur <mark>chaque beat</mark>
+                </div>
+                <div class="studio-viewport-top">
+                  <span>Motion Blur · ON</span>
+                  <span>1920×1080 · WebM / MP4</span>
+                </div>
+              </div>
+
+              <div class="studio-mcp-bar">
+                <span class="studio-mcp-tag">● MCP · Claude</span>
+                <span style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">Découpe sur les drops + keyframes caméra + sous-titres</span>
+              </div>
+
+              <div class="studio-timeline">
+                <div class="studio-playhead"></div>
+                <div class="timeline-track">
+                  <span class="track-label">Vidéo V1</span>
+                  <div class="track-lane">
+                    <div class="track-clip track-clip--video"></div>
+                    <div class="track-clip track-clip--video2"></div>
+                  </div>
+                </div>
+                <div class="timeline-track">
+                  <span class="track-label">3D .GLB</span>
+                  <div class="track-lane">
+                    <div class="track-clip track-clip--3d"></div>
+                  </div>
+                </div>
+                <div class="timeline-track">
+                  <span class="track-label">Kinetic</span>
+                  <div class="track-lane">
+                    <div class="track-clip track-clip--text"></div>
+                  </div>
+                </div>
+                <div class="timeline-track">
+                  <span class="track-label">Beats AI</span>
+                  <div class="track-lane">
+                    <div class="track-clip track-clip--audio"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PRODUCT 2: INSIGHT NEXUS -->
+      <article class="product-card product-card--wide" data-reveal>
+        <div class="product-content">
+          <div>
+            <div class="product-top-row">
+              <div class="product-identity">
+                <div class="product-logo">
+                  <%= image_tag "insight-logo.png", alt: "Logo Insight Nexus" %>
+                </div>
+                <div>
+                  <div class="product-eyebrow">Plateforme Web · API & Connecteur IA</div>
+                  <h3 class="product-name">Insight Nexus</h3>
+                </div>
+              </div>
+              <a href="https://insight-nexus.fr/" target="_blank" rel="noopener noreferrer" class="live-url-pill">
+                <span>insight-nexus.fr</span>
+                <span>↗</span>
+              </a>
+            </div>
+
+            <p class="product-summary">
+              Plateforme francophone dédiée à l'actualité gaming, aux <strong>guides stratégiques évolutifs</strong> au fil des patchs et aux analyses tech & IA, sans publicité intrusive — doublée d'un socle développeur ouvert.
+            </p>
+
+            <ul class="feature-bullets">
+              <li>
+                <span class="bullet-check">→</span>
+                <span><strong>Média, wikis & métadonnées IGDB</strong> : catalogue de jeux synchronisé, guides structurés, back-office éditorial complet et authentification unifiée.</span>
+              </li>
+              <li>
+                <span class="bullet-check">→</span>
+                <span><strong>Serveur MCP (OAuth 2.0 & Streamable HTTP)</strong> : connecteur universel permettant à Claude, ChatGPT ou Cursor d'interagir avec les outils Insight.</span>
+              </li>
+              <li>
+                <span class="bullet-check">→</span>
+                <span><strong>Portail Développeurs</strong> : création d'applications et de comptes bots dédiés via API REST et passerelle WebSocket temps réel.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="product-footer">
+            <div class="chip-row">
+              <span class="chip chip--platform">Ruby on Rails API</span>
+              <span class="chip">React & Vite</span>
+              <span class="chip">PostgreSQL & Redis</span>
+              <span class="chip">Sidekiq</span>
+              <span class="chip">OAuth 2.0 / MCP</span>
+            </div>
+            <a href="https://insight-nexus.fr/" target="_blank" rel="noopener noreferrer" class="product-cta-link">
+              Visiter Insight Nexus <span>↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Custom Nexus + MCP & Developer Portal Preview -->
+        <div class="product-preview" aria-hidden="true">
+          <div class="ui-window">
+            <div class="ui-window-bar">
+              <div class="ui-window-dots"><i></i><i></i><i></i></div>
+              <span>insight-nexus.fr · Hub & MCP</span>
+              <span>TLS 1.3 · FR</span>
+            </div>
+            <div class="nexus-mockup-body">
+              <div class="nexus-guide-row">
+                <div>
+                  <div class="nexus-guide-title">Guides Stratégiques & Patchs Live</div>
+                  <div class="nexus-guide-meta">Synchronisation IGDB · Wikis · Zéro pub intrusive</div>
+                </div>
+                <span class="mini-pill mini-pill--green">v1.x Live</span>
+              </div>
+
+              <div class="nexus-mcp-box">
+                <div class="nexus-mcp-endpoint">
+                  <span>Serveur MCP · Streamable HTTP</span>
+                  <span style="color:var(--emerald);">OAuth 2.0 Actif</span>
+                </div>
+                <div style="color:var(--text-primary); overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
+                  https://api.insight-nexus.fr/mcp
+                </div>
+                <div class="nexus-mcp-clients">
+                  <span class="mini-pill">Claude</span>
+                  <span class="mini-pill">ChatGPT</span>
+                  <span class="mini-pill">Claude Code / Cursor</span>
+                </div>
+              </div>
+
+              <div class="nexus-guide-row">
+                <div>
+                  <div class="nexus-guide-title">Portail Développeurs & Bots</div>
+                  <div class="nexus-guide-meta">REST API · Passerelle WebSocket · Badge BOT</div>
+                </div>
+                <span class="mini-pill">/developers</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ROW OF 2 NATIVE APPLICATIONS: INSIGHT APP + ORBIT LAUNCHER -->
+      <div class="bento-row-two">
+        <!-- PRODUCT 3: INSIGHT (DESKTOP & MOBILE) -->
+        <article class="product-card product-card--vertical" data-reveal>
+          <div class="product-content">
+            <div>
+              <div class="product-top-row">
+                <div class="product-identity">
+                  <div class="product-logo">
+                    <%= image_tag "insight-logo.png", alt: "Logo Insight App" %>
+                  </div>
+                  <div>
+                    <div class="product-eyebrow">App Native Desktop & Mobile</div>
+                    <h3 class="product-name">Insight</h3>
+                  </div>
+                </div>
+                <a href="https://insight-nexus.fr/applications/insight" target="_blank" rel="noopener noreferrer" class="live-url-pill">
+                  <span>/applications/insight</span>
+                  <span>↗</span>
+                </a>
+              </div>
+
+              <p class="product-summary">
+                QG communautaire temps réel pour les joueurs : messagerie instantanée, serveurs dédiés et <strong>salons vocaux HD basse latence</strong>, distribué nativement sur ordinateur et mobile.
+              </p>
+
+              <ul class="feature-bullets">
+                <li>
+                  <span class="bullet-check">→</span>
+                  <span><strong>Desktop & iOS</strong> : builds natifs <strong>macOS Apple Silicon</strong> (<code>.dmg</code>), <strong>Windows 64-bit</strong> (<code>.msi</code>) sous Tauri/Rust, et application <strong>iPhone (App Store)</strong> sous React Native / Expo.</span>
+                </li>
+                <li>
+                  <span class="bullet-check">→</span>
+                  <span><strong>Audio/Vidéo WebRTC & ActionCable</strong> : signalisation sécurisée, gestion fine des rôles/permissions, présence en direct et mises à jour optimistes.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="product-footer">
+              <div class="chip-row">
+                <span class="chip chip--platform">macOS Silicon</span>
+                <span class="chip chip--platform">Windows 64-bit</span>
+                <span class="chip chip--platform">iOS App Store</span>
+                <span class="chip">Tauri (Rust)</span>
+                <span class="chip">React Native / Expo</span>
+                <span class="chip">WebRTC</span>
+              </div>
+              <a href="https://insight-nexus.fr/applications/insight" target="_blank" rel="noopener noreferrer" class="product-cta-link">
+                Voir la landing & téléchargements <span>↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="product-preview" aria-hidden="true">
+            <div class="ui-window">
+              <div class="ui-window-bar">
+                <div class="ui-window-dots"><i></i><i></i><i></i></div>
+                <span>Insight · Réseau Communautaire</span>
+                <span>macOS · Win · iOS</span>
+              </div>
+              <div class="voice-mockup-body">
+                <div class="voice-room-head">
+                  <span class="voice-channel-name">🔊 Salon Vocal · Escouade</span>
+                  <span class="voice-latency">● WebRTC · 14 ms</span>
+                </div>
+                <div class="voice-peers">
+                  <div class="voice-peer voice-peer--speaking">
+                    <span class="peer-avatar">AR</span>
+                    <span class="peer-name">Argoat#001</span>
+                  </div>
+                  <div class="voice-peer">
+                    <span class="peer-avatar">AK</span>
+                    <span class="peer-name">Akira</span>
+                  </div>
+                  <div class="voice-peer">
+                    <span class="peer-avatar">🤖</span>
+                    <span class="peer-name">NexusBot</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRODUCT 4: ORBIT LAUNCHER -->
+        <article class="product-card product-card--vertical" data-reveal>
+          <div class="product-content">
+            <div>
+              <div class="product-top-row">
+                <div class="product-identity">
+                  <div class="product-logo product-logo--orbit">
+                    <%= image_tag "orbit-logo.png", alt: "Logo Orbit Launcher" %>
+                  </div>
+                  <div>
+                    <div class="product-eyebrow">Launcher Desktop · Insight Verse</div>
+                    <h3 class="product-name">Orbit</h3>
+                  </div>
+                </div>
+                <a href="https://insight-nexus.fr/applications/orbit" target="_blank" rel="noopener noreferrer" class="live-url-pill">
+                  <span>/applications/orbit</span>
+                  <span>↗</span>
+                </a>
+              </div>
+
+              <p class="product-summary">
+                Launcher desktop natif dédié aux jeux de l'univers <strong>Insight Verse</strong> (dont <em>Yoki</em>, RPG 2D développé sous <strong>Unity 6</strong>), relié au compte unique Insight.
+              </p>
+
+              <ul class="feature-bullets">
+                <li>
+                  <span class="bullet-check">→</span>
+                  <span><strong>Distribution & Auto-Update</strong> : téléchargement, installation et mise à jour transparente des jeux sur <strong>macOS Apple Silicon</strong> et <strong>Windows 64-bit</strong>.</span>
+                </li>
+                <li>
+                  <span class="bullet-check">→</span>
+                  <span><strong>Progression Cloud Cross-App</strong> : synchronisation automatique des sauvegardes, du temps de jeu, des badges d'arène et du <em>Yokidex</em> sur le profil Insight.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="product-footer">
+              <div class="chip-row">
+                <span class="chip chip--cyan">macOS Silicon</span>
+                <span class="chip chip--cyan">Windows 64-bit</span>
+                <span class="chip">Tauri v2 (Rust)</span>
+                <span class="chip">Unity 6 (C#)</span>
+                <span class="chip">Cloud Sync</span>
+              </div>
+              <a href="https://insight-nexus.fr/applications/orbit" target="_blank" rel="noopener noreferrer" class="product-cta-link">
+                Découvrir Orbit & téléchargements <span>↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="product-preview" aria-hidden="true">
+            <div class="ui-window">
+              <div class="ui-window-bar">
+                <div class="ui-window-dots"><i></i><i></i><i></i></div>
+                <span>Orbit · Insight Verse Launcher</span>
+                <span>Auto-Updater</span>
+              </div>
+              <div class="orbit-mockup-body">
+                <div class="orbit-game-row">
+                  <div>
+                    <div class="orbit-game-title">Yoki — Insight Verse</div>
+                    <div class="orbit-game-sub">Unity 6 · Yokidex & Badges synchronisés</div>
+                  </div>
+                  <span class="orbit-play-badge">▶ Prêt à jouer</span>
+                </div>
+                <div class="orbit-sync-bar">
+                  <span>☁ Sauvegarde Cloud synchronisée</span>
+                  <span style="color:var(--emerald);">Compte Insight lié</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>

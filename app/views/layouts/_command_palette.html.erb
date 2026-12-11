@@ -1,0 +1,110 @@
+<div class="cmd-backdrop" data-portfolio-target="palette" data-action="click->portfolio#backdropClose" hidden>
+  <div class="cmd-dialog" role="dialog" aria-modal="true" aria-label="Palette de navigation rapide">
+    <div class="cmd-search-bar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"></circle>
+        <path d="m20 20-3.5-3.5"></path>
+      </svg>
+      <input
+        type="text"
+        class="cmd-input"
+        placeholder="Rechercher un produit, une section ou une action…"
+        autocomplete="off"
+        data-portfolio-target="paletteInput"
+        data-action="input->portfolio#filterPalette keydown->portfolio#navigatePalette"
+      >
+      <span class="kbd">ESC</span>
+    </div>
+
+    <div class="cmd-list" data-portfolio-target="paletteList">
+      <div class="cmd-group-label">Écosystème en production</div>
+
+      <button type="button" class="cmd-option is-selected" data-portfolio-target="paletteOption" data-keywords="insight studio video 2d 3d ia mcp montage" data-url="https://studio.insight-nexus.fr/" data-action="click->portfolio#runCommand">
+        <span class="cmd-option-left">
+          <span>Ouvrir Insight Studio</span>
+        </span>
+        <span class="cmd-option-hint">studio.insight-nexus.fr ↗</span>
+      </button>
+
+      <button type="button" class="cmd-option" data-portfolio-target="paletteOption" data-keywords="insight nexus guides gaming mcp api bots" data-url="https://insight-nexus.fr/" data-action="click->portfolio#runCommand">
+        <span class="cmd-option-left">
+          <span>Ouvrir Insight Nexus</span>
+        </span>
+        <span class="cmd-option-hint">insight-nexus.fr ↗</span>
+      </button>
+
+      <button type="button" class="cmd-option" data-portfolio-target="paletteOption" data-keywords="insight app desktop macos silicon windows mobile ios appstore vocal webrtc" data-url="https://insight-nexus.fr/applications/insight" data-action="click->portfolio#runCommand">
+        <span class="cmd-option-left">
+          <span>Insight — Desktop (macOS / Windows) & iOS</span>
+        </span>
+        <span class="cmd-option-hint">/applications/insight ↗</span>
+      </button>
+
+      <button type="button" class="cmd-option" data-portfolio-target="paletteOption" data-keywords="orbit launcher jeux yoki tauri unity" data-url="https://insight-nexus.fr/applications/orbit" data-action="click->portfolio#runCommand">
+        <span class="cmd-option-left">
+          <span>Orbit — Launcher Insight Verse</span>
+        </span>
+        <span class="cmd-option-hint">/applications/orbit ↗</span>
+      </button>
+
+      <div class="cmd-group-label">Sections</div>
+
+      <button type="button" class="cmd-option" data-portfolio-target="paletteOption" data-keywords="ecosysteme projets produits" data-anchor="#ecosysteme" data-action="click->portfolio#runCommand">
+        <span class="cmd-option-left"><span>Aller à l'Écosystème Insight</span></span>
+        <span class="cmd-option-hint">#ecosysteme</span>
+      </button>
+
+      <button type="button" class="cmd-option" data-portfolio-target="paletteOption" data-keywords="architecture systeme rails mcp webrtc cloudflare" data-anchor="#architecture" data-action="click->portfolio#runCommand">
+        <span class="cmd-option-left"><span>Aller à l'Architecture Unifiée</span></span>
+        <span class="cmd-option-hint">#architecture</span>
+      </button>
+
+      <button type="button" class="cmd-option" data-portfolio-target="paletteOption" data-keywords="entreprise saas experience maglev jsonb rh design system" data-anchor="#entreprise" data-action="click->portfolio#runCommand">
+        <span class="cmd-option-left"><span>Aller aux Expériences en Entreprise</span></span>
+        <span class="cmd-option-hint">#entreprise</span>
+      </button>
+
+      <button type="button" class="cmd-option" data-portfolio-target="paletteOption" data-keywords="stack competences profil a propos" data-anchor="#stack" data-action="click->portfolio#runCommand">
+        <span class="cmd-option-left"><span>Aller au Stack Technique & Profil</span></span>
+        <span class="cmd-option-hint">#stack</span>
+      </button>
+
+      <button type="button" class="cmd-option" data-portfolio-target="paletteOption" data-keywords="contact message formulaire" data-anchor="#contact" data-action="click->portfolio#runCommand">
+        <span class="cmd-option-left"><span>Me contacter</span></span>
+        <span class="cmd-option-hint">#contact</span>
+      </button>
+
+      <div class="cmd-group-label">Profils & Actions</div>
+
+      <button type="button" class="cmd-option" data-portfolio-target="paletteOption" data-keywords="github code repos daani7" data-url="https://github.com/Daani7" data-action="click->portfolio#runCommand">
+        <span class="cmd-option-left"><span>Voir le profil GitHub (@Daani7)</span></span>
+        <span class="cmd-option-hint">github.com ↗</span>
+      </button>
+
+      <button type="button" class="cmd-option" data-portfolio-target="paletteOption" data-keywords="linkedin cv reseau professionnel" data-url="https://www.linkedin.com/in/dani-derbala-212320273/" data-action="click->portfolio#runCommand">
+        <span class="cmd-option-left"><span>Voir le profil LinkedIn</span></span>
+        <span class="cmd-option-hint">linkedin.com ↗</span>
+      </button>
+
+      <button type="button" class="cmd-option" data-portfolio-target="paletteOption" data-keywords="insight compte pseudo argoat contact" data-copy="Argoat#001" data-action="click->portfolio#runCommand">
+        <span class="cmd-option-left"><span>Copier mon identifiant Insight</span></span>
+        <span class="cmd-option-hint">Argoat#001</span>
+      </button>
+
+      <button type="button" class="cmd-option" data-portfolio-target="paletteOption" data-keywords="email mail copier adresse" data-copy="dani.derbala77210@gmail.com" data-action="click->portfolio#runCommand">
+        <span class="cmd-option-left"><span>Copier l'adresse email</span></span>
+        <span class="cmd-option-hint">dani.derbala77210@gmail.com</span>
+      </button>
+
+      <button type="button" class="cmd-option" data-portfolio-target="paletteOption" data-keywords="theme clair sombre light dark apparence" data-theme-toggle="true" data-action="click->portfolio#runCommand">
+        <span class="cmd-option-left"><span>Basculer le thème (Sombre / Clair)</span></span>
+        <span class="cmd-option-hint">Thème</span>
+      </button>
+    </div>
+
+    <div class="cmd-footer">
+      <span>↑↓ Naviguer · ↵ Valider</span>
+      <span>Dani Derbala</span>
+    </div>
+  </div>
+</div>

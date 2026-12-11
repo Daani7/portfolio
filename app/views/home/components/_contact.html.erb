@@ -1,54 +1,144 @@
-<div class="contact-grid">
-  <!-- Left: Info -->
-  <div class="contact-info scroll-reveal">
-    <h2>Parlons de votre <span class="gradient-text">Projet</span></h2>
-    <p>Vous avez une idée ambitieuse ou un besoin technique précis ? Je suis là pour transformer vos concepts en réalité digitale.</p>
+<section id="contact" class="section-block">
+  <div class="shell">
+    <header class="section-head" data-reveal>
+      <span class="section-index">05 / Contact</span>
+      <h2 class="section-title">Discutons de votre prochain projet.</h2>
+      <p class="section-desc">
+        Opportunité produit, besoin d'architecture Full-Stack ou échange technique : contactez-moi directement ou laissez un message ci-dessous.
+      </p>
+    </header>
 
-    <div class="contact-item">
-      <div class="contact-item-icon contact-item-icon--mail">
-        <i class="fas fa-envelope"></i>
-      </div>
-      <div>
-        <h4>Email</h4>
-        <p>dani.derbala77210@gmail.com</p>
-      </div>
-    </div>
+    <div class="contact-layout">
+      <!-- Direct Channels -->
+      <div class="channel-list" data-reveal>
+        <button
+          type="button"
+          class="channel-card"
+          data-action="click->portfolio#copyText"
+          data-copy-value="dani.derbala77210@gmail.com"
+          data-copy-label="Email copié : dani.derbala77210@gmail.com"
+        >
+          <div class="channel-left">
+            <div class="channel-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </div>
+            <div style="min-width:0;">
+              <div class="channel-label">Email direct</div>
+              <div class="channel-value">dani.derbala77210@gmail.com</div>
+            </div>
+          </div>
+          <span class="channel-action">Copier</span>
+        </button>
 
-    <div class="contact-item">
-      <div class="contact-item-icon contact-item-icon--discord">
-        <i class="fab fa-discord"></i>
-      </div>
-      <div>
-        <h4>Discord</h4>
-        <p>da.dan_</p>
-      </div>
-    </div>
-  </div>
+        <a href="https://www.linkedin.com/in/dani-derbala-212320273/" target="_blank" rel="noopener noreferrer" class="channel-card">
+          <div class="channel-left">
+            <div class="channel-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+              </svg>
+            </div>
+            <div style="min-width:0;">
+              <div class="channel-label">LinkedIn</div>
+              <div class="channel-value">in/dani-derbala-212320273</div>
+            </div>
+          </div>
+          <span class="channel-action">Ouvrir ↗</span>
+        </a>
 
-  <!-- Right: Form -->
-  <div class="glass contact-form-card scroll-reveal scroll-delay-1">
-    <form class="form-grid">
-      <div class="form-group">
-        <label class="form-label">Nom</label>
-        <input type="text" class="form-input" placeholder="Votre nom">
-      </div>
-      <div class="form-group">
-        <label class="form-label">Email</label>
-        <input type="email" class="form-input" placeholder="votre@email.com">
-      </div>
-      <div class="form-group form-group--full">
-        <label class="form-label">Sujet</label>
-        <input type="text" class="form-input" placeholder="Comment puis-je vous aider ?">
-      </div>
-      <div class="form-group form-group--full">
-        <label class="form-label">Message</label>
-        <textarea class="form-input" placeholder="Votre message..."></textarea>
-      </div>
-      <div class="form-group form-group--full">
-        <button type="submit" class="btn-glow" style="width: 100%; justify-content: center;">
-          Envoyer le message <i class="fas fa-paper-plane"></i>
+        <a href="https://github.com/Daani7" target="_blank" rel="noopener noreferrer" class="channel-card">
+          <div class="channel-left">
+            <div class="channel-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+              </svg>
+            </div>
+            <div style="min-width:0;">
+              <div class="channel-label">GitHub</div>
+              <div class="channel-value">github.com/Daani7</div>
+            </div>
+          </div>
+          <span class="channel-action">Ouvrir ↗</span>
+        </a>
+
+        <button
+          type="button"
+          class="channel-card"
+          data-action="click->portfolio#copyText"
+          data-copy-value="Argoat#001"
+          data-copy-label="Compte Insight copié : Argoat#001"
+        >
+          <div class="channel-left">
+            <div class="channel-icon channel-icon--brand">
+              <%= image_tag "insight-logo.png", alt: "Insight" %>
+            </div>
+            <div style="min-width:0;">
+              <div class="channel-label">Insight <span class="channel-badge-founder">Fondateur</span></div>
+              <div class="channel-value">Argoat#001</div>
+            </div>
+          </div>
+          <span class="channel-action">Copier</span>
+        </button>
+
+        <button
+          type="button"
+          class="channel-card"
+          data-action="click->portfolio#copyText"
+          data-copy-value="da.dan_"
+          data-copy-label="Pseudo Discord copié : da.dan_"
+        >
+          <div class="channel-left">
+            <div class="channel-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.52.07.07 0 0 0-.08.04c-.21.38-.44.87-.61 1.25a18.27 18.27 0 0 0-5.48 0 12.64 12.64 0 0 0-.62-1.25.08.08 0 0 0-.08-.04 19.74 19.74 0 0 0-4.89 1.52.07.07 0 0 0-.03.03C.53 9.05-.32 13.58.1 18.06a.08.08 0 0 0 .03.06 19.9 19.9 0 0 0 5.99 3.03.08.08 0 0 0 .08-.03c.46-.63.87-1.3 1.22-2a.08.08 0 0 0-.04-.11 13.1 13.1 0 0 1-1.87-.9.08.08 0 0 1-.01-.13c.13-.09.25-.19.37-.29a.07.07 0 0 1 .08-.01c3.93 1.79 8.18 1.79 12.07 0a.07.07 0 0 1 .08.01c.12.1.25.2.37.29a.08.08 0 0 1-.01.13c-.6.35-1.22.65-1.87.9a.08.08 0 0 0-.04.11c.36.7.77 1.37 1.22 2a.08.08 0 0 0 .08.03 19.83 19.83 0 0 0 6-3.03.08.08 0 0 0 .03-.06c.5-5.18-.84-9.68-3.55-13.66a.06.06 0 0 0-.03-.03ZM8.02 15.33c-1.18 0-2.16-1.08-2.16-2.42 0-1.33.96-2.42 2.16-2.42 1.21 0 2.18 1.1 2.16 2.42 0 1.34-.96 2.42-2.16 2.42Zm7.97 0c-1.18 0-2.16-1.08-2.16-2.42 0-1.33.96-2.42 2.16-2.42 1.21 0 2.18 1.1 2.16 2.42 0 1.34-.95 2.42-2.16 2.42Z"/>
+              </svg>
+            </div>
+            <div style="min-width:0;">
+              <div class="channel-label">Discord</div>
+              <div class="channel-value">da.dan_</div>
+            </div>
+          </div>
+          <span class="channel-action">Copier</span>
         </button>
       </div>
-    </form>
+
+      <!-- Working Contact Form -->
+      <div class="contact-form-panel" data-reveal>
+        <form class="clean-form" data-action="submit->portfolio#submitContact" novalidate>
+          <!-- Honeypot -->
+          <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute; left:-9999px; opacity:0;" aria-hidden="true">
+
+          <div class="field">
+            <label for="contact-name">Nom</label>
+            <input id="contact-name" name="name" type="text" required placeholder="Votre nom">
+          </div>
+
+          <div class="field">
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" required placeholder="vous@entreprise.fr">
+          </div>
+
+          <div class="field field--full">
+            <label for="contact-subject">Sujet</label>
+            <input id="contact-subject" name="subject" type="text" placeholder="Opportunité, projet produit, architecture…">
+          </div>
+
+          <div class="field field--full">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" required placeholder="Décrivez brièvement votre besoin ou contexte…"></textarea>
+          </div>
+
+          <div class="form-submit-row">
+            <span class="form-status" data-portfolio-target="formStatus" aria-live="polite"></span>
+            <button type="submit" class="btn-primary" data-portfolio-target="submitBtn">
+              <span>Envoyer le message</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
   </div>
-</div>
+</section>

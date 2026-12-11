@@ -1,0 +1,79 @@
+<section id="architecture" class="section-block">
+  <div class="shell">
+    <header class="section-head" data-reveal>
+      <span class="section-index">02 / Architecture Système</span>
+      <h2 class="section-title">Une infrastructure unifiée et souveraine.</h2>
+      <p class="section-desc">
+        Plutôt que d'empiler des services tiers dispersés, l'ensemble des clients Web, Desktop, Mobile et agents IA dialoguent avec un même noyau applicatif auto-hébergé en France.
+      </p>
+    </header>
+
+    <div class="arch-diagram" data-reveal>
+      <div class="arch-tier">
+        <span class="arch-tier-label">Couche Clients & Agents</span>
+        <div class="arch-nodes-grid">
+          <div class="arch-node">
+            <div class="arch-node-title">Web & Studio 2D/3D</div>
+            <div class="arch-node-meta">React · TypeScript · Vite · Three.js / WebGL</div>
+          </div>
+          <div class="arch-node">
+            <div class="arch-node-title">Desktop Natif</div>
+            <div class="arch-node-meta">Tauri v2 · Rust · macOS Apple Silicon & Windows</div>
+          </div>
+          <div class="arch-node">
+            <div class="arch-node-title">Mobile Natif iOS</div>
+            <div class="arch-node-meta">React Native · Expo · WebRTC · App Store</div>
+          </div>
+          <div class="arch-node">
+            <div class="arch-node-title">Clients IA & Bots</div>
+            <div class="arch-node-meta">Claude · ChatGPT · Cursor · SDK Bots</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="arch-connector">
+        HTTPS · WebSockets (ActionCable) · Signalisation WebRTC · Streamable HTTP (MCP / OAuth 2.0)
+      </div>
+
+      <div class="arch-tier">
+        <span class="arch-tier-label">Noyau Métier & Temps Réel</span>
+        <div class="arch-nodes-grid arch-nodes-grid--three">
+          <div class="arch-node arch-node--core">
+            <div class="arch-node-title">Insight Nexus API</div>
+            <div class="arch-node-meta">Ruby on Rails · Auth JWT & OAuth 2.0 · Rôles & permissions</div>
+          </div>
+          <div class="arch-node arch-node--core">
+            <div class="arch-node-title">Moteur Temps Réel</div>
+            <div class="arch-node-meta">ActionCable · Présence live · Salons vocaux WebRTC · Passerelle Bots</div>
+          </div>
+          <div class="arch-node arch-node--core">
+            <div class="arch-node-title">Serveur MCP & Releases</div>
+            <div class="arch-node-meta">Pilotage live d'Insight Studio · Distribution & Cloud Save Orbit</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="arch-connector">
+        Persistance Relationnelle & JSONB · Files Asynchrones · Protection Edge
+      </div>
+
+      <div class="arch-tier">
+        <span class="arch-tier-label">Données & Hébergement</span>
+        <div class="arch-nodes-grid arch-nodes-grid--three">
+          <div class="arch-node">
+            <div class="arch-node-title">PostgreSQL</div>
+            <div class="arch-node-meta">Modèle relationnel strict, indexation JSONB & sauvegardes</div>
+          </div>
+          <div class="arch-node">
+            <div class="arch-node-title">Redis & Sidekiq</div>
+            <div class="arch-node-meta">Pub/Sub temps réel, cache haute fréquence & jobs asynchrones</div>
+          </div>
+          <div class="arch-node">
+            <div class="arch-node-title">Serveurs Dédiés (France)</div>
+            <div class="arch-node-meta">100 % auto-hébergé · Chiffrement de bout en bout · Réseau Cloudflare</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
