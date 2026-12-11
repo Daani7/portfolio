@@ -1,0 +1,55 @@
+name: Deploy Portfolio to GitHub Pages
+
+on:
+  push:
+    branches: ["master"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      BUNDLE_WITHOUT: "development:test"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          bundler-cache: true
+
+      - name: Precompile assets and export static site
+        run: |
+          RAILS_ENV=production STATIC_EXPORT=true RAILS_RELATIVE_URL_ROOT=/portfolio SECRET_KEY_BASE_DUMMY=1 bundle exec rails assets:precompile
+          RAILS_ENV=production STATIC_EXPORT=true RAILS_RELATIVE_URL_ROOT=/portfolio SECRET_KEY_BASE_DUMMY=1 bundle exec rails runner script/build_static.rb
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
