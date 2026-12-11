@@ -330,6 +330,23 @@ export default class extends Controller {
 
     statusEl.textContent = ""
     statusEl.classList.remove("is-error")
+
+    if (this.element.dataset.staticMode === "true") {
+      const subject = payload.subject || `Contact portfolio — ${payload.name}`
+      const body = [
+        "Bonjour Dani,",
+        "",
+        payload.message,
+        "",
+        "—",
+        `${payload.name} (${payload.email})`
+      ].join("\n")
+      window.location.href = `mailto:dani.derbala77210@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
+      statusEl.textContent = "Votre client mail a été ouvert avec le message pré-rempli."
+      this.showToast("Ouverture de votre client mail…")
+      return
+    }
+
     btn.disabled = true
 
     const csrf = document.querySelector('meta[name="csrf-token"]')?.getAttribute("content") || ""
